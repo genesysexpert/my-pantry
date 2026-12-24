@@ -1,0 +1,9 @@
+{
+  "name": "my-pantry",
+  "private": true,
+  "type": "module",
+  "description": "Home inventory web app for iPhone. No dependencies, no build step.",
+  "scripts": {
+    "test": "node --test tests/*.test.mjs"
+  }
+}
