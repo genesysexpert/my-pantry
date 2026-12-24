@@ -1,0 +1,5 @@
+/* To buy rows. */
+.got{border:1px solid var(--acc);background:none;color:var(--acc);border-radius:10px;padding:0 14px;height:40px;font-weight:600;font-size:14px}
+.shoprow{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;align-items:center;border-top:1px solid var(--line);padding:10px 12px 10px 16px}
+.shoprow:first-child{border-top:0}
+.lvl.inline{display:inline}

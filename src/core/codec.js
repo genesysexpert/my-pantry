@@ -1,4 +1,4 @@
-// Backup codes and setup links: the item list as compact JSON in base64url.
+// Codec for backup codes and setup links: the item list as compact JSON in base64url.
 // A code is untrusted input, so decoding checks size, shape and every field.
 
 import { LIMITS } from './config.js';

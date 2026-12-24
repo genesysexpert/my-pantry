@@ -26,12 +26,3 @@ export const LIMITS = Object.freeze({
   note: 120,
   id: 64,
 });
-
-export const STAPLES = Object.freeze([
-  ['Rice', 'Pantry'], ['Wheat flour', 'Pantry'], ['Sugar', 'Pantry'], ['Salt', 'Spices'],
-  ['Cooking oil', 'Pantry'], ['Lentils', 'Pantry'], ['Tea', 'Pantry'], ['Coffee', 'Pantry'],
-  ['Milk', 'Fridge'], ['Eggs', 'Fridge'], ['Butter', 'Fridge'], ['Yogurt', 'Fridge'],
-  ['Bread', 'Pantry'], ['Onions', 'Produce'], ['Potatoes', 'Produce'], ['Tomatoes', 'Produce'],
-  ['Garlic', 'Produce'], ['Ginger', 'Produce'], ['Turmeric', 'Spices'], ['Chilli powder', 'Spices'],
-  ['Cumin', 'Spices'], ['Frozen peas', 'Freezer'], ['Dish soap', 'Cleaning'], ['Shampoo', 'Personal care'],
-]);

@@ -1,0 +1,11 @@
+/* Level picker and item facts. */
+.levels{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.lv{border:1px solid var(--line);background:var(--card);border-radius:14px;padding:12px 4px 10px;display:grid;justify-items:center;gap:6px;font-weight:600;font-size:14px;min-height:72px}
+.lv[aria-pressed=true]{border-color:currentColor;box-shadow:inset 0 0 0 1px currentColor}
+.lv.l3[aria-pressed=true],.lv.l2[aria-pressed=true]{background:var(--accsoft)}
+.lv.l1[aria-pressed=true]{background:var(--ambsoft)}.lv.l0[aria-pressed=true]{background:var(--redsoft)}
+.lv.l3,.lv.l2,.lv.l1,.lv.l0{color:var(--ink)}
+.lv.l3[aria-pressed=true],.lv.l2[aria-pressed=true]{color:var(--acc)}.lv.l1[aria-pressed=true]{color:var(--amb)}.lv.l0[aria-pressed=true]{color:var(--red)}
+.facts{margin-top:16px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:4px 14px;font-size:14px}
+.facts div{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-top:1px solid var(--line)}
+.facts div:first-child{border-top:0}.facts span{color:var(--mute)}

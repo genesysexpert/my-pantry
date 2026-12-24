@@ -13,95 +13,11 @@
 <title>My Pantry</title>
 <link rel="apple-touch-icon" href="icon-180.png">
 <link rel="icon" href="icon-180.png">
-<link rel="stylesheet" href="css/app.css">
-<script type="module" src="js/app.js"></script>
+<link rel="stylesheet" href="src/core/base.css">
+<script type="module" src="src/app/main.js"></script>
 </head>
 <body>
-<header><div class="wrap">
-  <div class="top"><h1>Kitchen</h1><button class="addbtn" id="add" type="button">+ Add item</button></div>
-  <div class="status" id="status" role="status">Loading your kitchen…</div>
-  <div class="stats">
-    <button class="stat" id="sExp" type="button" data-go="alerts"><b id="nExp">0</b><span>Expiring soon</span></button>
-    <button class="stat" id="sLow" type="button" data-go="shop"><b id="nLow">0</b><span>Low or out</span></button>
-    <button class="stat" id="sAll" type="button" data-go="all"><b id="nAll">0</b><span>At home</span></button>
-  </div>
-</div></header>
-
-<nav><div class="wrap">
-  <div class="tabs" role="tablist">
-    <button class="tab" role="tab" type="button" data-tab="all" aria-selected="true">At home</button>
-    <button class="tab" role="tab" type="button" data-tab="alerts" aria-selected="false">Alerts</button>
-    <button class="tab" role="tab" type="button" data-tab="shop" aria-selected="false">To buy</button>
-  </div>
-  <div class="tools">
-    <input class="search" id="q" type="search" placeholder="Search in English or ಕನ್ನಡ" aria-label="Search items" autocomplete="off" maxlength="60">
-    <div class="chips" id="cats"></div>
-  </div>
-</div></nav>
-
-<main><div class="wrap">
-  <div id="view"></div>
-  <div class="row footer"><button class="btn s" id="openBackup" type="button">Backup and restore</button></div>
-</div></main>
-
-<div class="sheet" id="quick" role="dialog" aria-modal="true" aria-labelledby="qName">
-  <div class="panel">
-    <h2 id="qName"></h2>
-    <p class="sub" id="qAlt" lang="kn"></p>
-    <div class="q">How much is left?</div>
-    <div class="levels" id="qLevels"></div>
-    <div class="facts" id="qFacts"></div>
-    <div class="row"><button class="btn s" id="qEdit" type="button">Edit details</button><span class="grow"></span><button class="btn p" id="qDone" type="button">Done</button></div>
-  </div>
-</div>
-
-<div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="fTitle">
-  <form class="panel" id="form" autocomplete="off">
-    <h2 id="fTitle">Add item</h2>
-    <div class="grid">
-      <label class="full">Name<input id="fName" required maxlength="60" placeholder="e.g. Basmati rice"></label>
-      <label class="full">Kannada name (optional)<input id="fAlt" maxlength="60" lang="kn" placeholder="ಉದಾ. ಅಕ್ಕಿ"></label>
-      <label class="full">Where<select id="fCat"></select></label>
-    </div>
-    <div class="q">How much is left?</div>
-    <div class="levels" id="fLevels"></div>
-    <div class="grid">
-      <label>Amount (optional)<input id="fQty" type="number" inputmode="decimal" min="0" max="1000000" step="any" placeholder="e.g. 5"></label>
-      <label>Unit<select id="fUnit"></select></label>
-      <label class="full">Expiry date (optional)<input id="fExp" type="date"></label>
-      <label class="full">Note (optional)<input id="fNote" maxlength="120" placeholder="Brand, shelf, anything"></label>
-    </div>
-    <div class="row">
-      <button type="button" class="btn d" id="fDel" hidden>Delete</button>
-      <span class="grow"></span>
-      <button type="button" class="btn s" id="fCancel">Cancel</button>
-      <button type="submit" class="btn p">Save</button>
-    </div>
-  </form>
-</div>
-
-<div class="sheet" id="starter" role="dialog" aria-modal="true" aria-labelledby="stTitle">
-  <div class="panel">
-    <h2 id="stTitle">Quick add staples</h2>
-    <p class="note intro">Tap what you have at home. You can add details afterwards.</p>
-    <div class="picks" id="picks"></div>
-    <div class="row"><span class="grow"></span><button class="btn s" id="stCancel" type="button">Cancel</button><button class="btn p" id="stAdd" type="button">Add selected</button></div>
-  </div>
-</div>
-
-<div class="sheet" id="backup" role="dialog" aria-modal="true" aria-labelledby="bTitle">
-  <div class="panel">
-    <h2 id="bTitle">Backup</h2>
-    <p class="note intro">Your list is saved only on this phone. Copy a backup code now and then, and keep it in Notes or send it to yourself.</p>
-    <div class="row flush"><button class="btn p" id="bCopy" type="button">Copy backup code</button></div>
-    <div class="q">Restore from a backup code</div>
-    <label>Paste the code here<textarea class="code" id="bIn" rows="3" spellcheck="false" autocapitalize="off"></textarea></label>
-    <p class="note" id="bMsg" role="status"></p>
-    <div class="row"><button class="btn d" id="bRestore" type="button">Replace my list with this backup</button><span class="grow"></span><button class="btn s" id="bClose" type="button">Close</button></div>
-  </div>
-</div>
-
-<div class="toast" id="toast" role="status"><span id="tMsg"></span><button id="tUndo" type="button">Undo</button></div>
+<!-- The app frame and every feature build their own screens; see ARCHITECTURE.md. -->
 <noscript><p class="note">My Pantry needs JavaScript turned on.</p></noscript>
 </body>
 </html>

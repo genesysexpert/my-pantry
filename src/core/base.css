@@ -1,10 +1,11 @@
+/* Shared look: colours, type, lists, buttons, sheets, forms, toast. */
 /* Fonts are served from this site, so no third party sees your visits. */
-@font-face{font-family:'Plus Jakarta Sans';font-style:normal;font-weight:400;font-display:swap;src:url(../fonts/plus-jakarta-sans-latin-400-normal.woff2) format('woff2')}
-@font-face{font-family:'Plus Jakarta Sans';font-style:normal;font-weight:500 600;font-display:swap;src:url(../fonts/plus-jakarta-sans-latin-600-normal.woff2) format('woff2')}
-@font-face{font-family:'Plus Jakarta Sans';font-style:normal;font-weight:700;font-display:swap;src:url(../fonts/plus-jakarta-sans-latin-700-normal.woff2) format('woff2')}
-@font-face{font-family:'Noto Sans Kannada';font-style:normal;font-weight:400;font-display:swap;src:url(../fonts/noto-sans-kannada-kannada-400-normal.woff2) format('woff2');unicode-range:U+0C80-0CFF,U+200C-200D,U+25CC}
-@font-face{font-family:'Noto Sans Kannada';font-style:normal;font-weight:500;font-display:swap;src:url(../fonts/noto-sans-kannada-kannada-500-normal.woff2) format('woff2');unicode-range:U+0C80-0CFF,U+200C-200D,U+25CC}
-@font-face{font-family:'Noto Sans Kannada';font-style:normal;font-weight:600;font-display:swap;src:url(../fonts/noto-sans-kannada-kannada-600-normal.woff2) format('woff2');unicode-range:U+0C80-0CFF,U+200C-200D,U+25CC}
+@font-face{font-family:'Plus Jakarta Sans';font-style:normal;font-weight:400;font-display:swap;src:url(../../fonts/plus-jakarta-sans-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:'Plus Jakarta Sans';font-style:normal;font-weight:500 600;font-display:swap;src:url(../../fonts/plus-jakarta-sans-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:'Plus Jakarta Sans';font-style:normal;font-weight:700;font-display:swap;src:url(../../fonts/plus-jakarta-sans-latin-700-normal.woff2) format('woff2')}
+@font-face{font-family:'Noto Sans Kannada';font-style:normal;font-weight:400;font-display:swap;src:url(../../fonts/noto-sans-kannada-kannada-400-normal.woff2) format('woff2');unicode-range:U+0C80-0CFF,U+200C-200D,U+25CC}
+@font-face{font-family:'Noto Sans Kannada';font-style:normal;font-weight:500;font-display:swap;src:url(../../fonts/noto-sans-kannada-kannada-500-normal.woff2) format('woff2');unicode-range:U+0C80-0CFF,U+200C-200D,U+25CC}
+@font-face{font-family:'Noto Sans Kannada';font-style:normal;font-weight:600;font-display:swap;src:url(../../fonts/noto-sans-kannada-kannada-600-normal.woff2) format('woff2');unicode-range:U+0C80-0CFF,U+200C-200D,U+25CC}
 :root{color-scheme:light dark;
 --bg:light-dark(#f6f7f5,#111312);--card:light-dark(#ffffff,#1b1e1c);--line:light-dark(#e4e7e3,#2a2e2b);--soft:light-dark(#eceeea,#242826);
 --ink:light-dark(#18201b,#eef2ee);--mute:light-dark(#68716b,#9aa39d);
@@ -19,26 +20,6 @@ button,input,select,textarea{font:inherit;color:inherit}
 button{cursor:pointer}
 :focus-visible{outline:3px solid var(--acc);outline-offset:2px}
 .wrap{max-width:680px;margin:0 auto}
-header{padding:calc(env(safe-area-inset-top) + 22px) 16px 6px}
-.top{display:flex;align-items:flex-start;justify-content:space-between;gap:12px}
-h1{font-size:32px;line-height:1.05;margin:0;font-weight:700;letter-spacing:-.025em}
-.addbtn{border:0;background:var(--acc);color:var(--onacc);border-radius:12px;padding:0 16px;height:42px;font-weight:600;font-size:15px;flex:none}
-.status{font-size:13px;color:var(--mute);margin:6px 0 16px}
-.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
-.stat{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:12px 14px;text-align:left;box-shadow:var(--sh)}
-.stat b{display:block;font-size:26px;line-height:1.15;font-weight:700;letter-spacing:-.02em}
-.stat span{font-size:13px;color:var(--mute)}
-#nExp{color:var(--red)}#nLow{color:var(--amb)}
-.stat.on{border-color:var(--ink)}
-nav{position:sticky;top:0;z-index:5;background:var(--bg);padding:12px 16px 0}
-.tabs{display:flex;gap:4px;padding:4px;background:var(--soft);border-radius:14px}
-.tab{flex:1;background:none;border:0;border-radius:10px;padding:8px 4px;font-weight:600;font-size:15px;color:var(--mute);min-height:40px}
-.tab[aria-selected=true]{background:var(--card);color:var(--ink);box-shadow:var(--sh)}
-.tools{padding:12px 0 4px;display:grid;gap:10px}
-.search{width:100%;font-size:16px;padding:11px 14px;border-radius:12px;border:1px solid var(--line);background:var(--card)}
-.chips{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding-bottom:4px}
-.chip{flex:none;border:1px solid var(--line);background:var(--card);border-radius:99px;padding:6px 14px;font-size:14px;min-height:36px;color:var(--mute);font-weight:500}
-.chip[aria-pressed=true]{background:var(--acc);color:var(--onacc);border-color:var(--acc)}
 main{padding:4px 16px calc(40px + env(safe-area-inset-bottom))}
 .note{font-size:13px;color:var(--mute);margin:12px 2px 4px}
 .group{margin:20px 2px 8px;font-size:13px;font-weight:600;color:var(--mute);display:flex;justify-content:space-between}
@@ -59,9 +40,6 @@ main{padding:4px 16px calc(40px + env(safe-area-inset-bottom))}
 .l2 .bars i:nth-child(-n+2){background:var(--acc)}.l2{color:var(--acc)}
 .l1 .bars i:first-child{background:var(--amb)}.l1{color:var(--amb)}
 .l0{color:var(--red)}.l0 .bars i{background:transparent;box-shadow:inset 0 0 0 1.5px var(--redsoft)}
-.got{border:1px solid var(--acc);background:none;color:var(--acc);border-radius:10px;padding:0 14px;height:40px;font-weight:600;font-size:14px}
-.shoprow{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;align-items:center;border-top:1px solid var(--line);padding:10px 12px 10px 16px}
-.shoprow:first-child{border-top:0}
 .empty{text-align:center;padding:40px 16px;color:var(--mute)}
 .empty h2{color:var(--ink);font-size:22px;margin:0 0 6px}
 .btn{border:0;border-radius:12px;padding:11px 18px;font-weight:600;min-height:46px}
@@ -73,31 +51,16 @@ main{padding:4px 16px calc(40px + env(safe-area-inset-bottom))}
 .panel h2{margin:0;font-size:22px;letter-spacing:-.02em}
 .panel .sub{font-family:'Noto Sans Kannada',sans-serif;color:var(--mute);font-size:15px;margin:2px 0 0}
 .q{font-size:14px;font-weight:600;color:var(--mute);margin:18px 0 8px}
-.levels{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
-.lv{border:1px solid var(--line);background:var(--card);border-radius:14px;padding:12px 4px 10px;display:grid;justify-items:center;gap:6px;font-weight:600;font-size:14px;min-height:72px}
-.lv[aria-pressed=true]{border-color:currentColor;box-shadow:inset 0 0 0 1px currentColor}
-.lv.l3[aria-pressed=true],.lv.l2[aria-pressed=true]{background:var(--accsoft)}
-.lv.l1[aria-pressed=true]{background:var(--ambsoft)}.lv.l0[aria-pressed=true]{background:var(--redsoft)}
-.lv.l3,.lv.l2,.lv.l1,.lv.l0{color:var(--ink)}
-.lv.l3[aria-pressed=true],.lv.l2[aria-pressed=true]{color:var(--acc)}.lv.l1[aria-pressed=true]{color:var(--amb)}.lv.l0[aria-pressed=true]{color:var(--red)}
-.facts{margin-top:16px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:4px 14px;font-size:14px}
-.facts div{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-top:1px solid var(--line)}
-.facts div:first-child{border-top:0}.facts span{color:var(--mute)}
 .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:14px}
 .full{grid-column:1/-1}
 label{display:grid;gap:4px;font-size:13px;font-weight:600;color:var(--mute)}
 label input,label select{font-size:16px;font-weight:400;color:var(--ink);padding:11px 12px;border-radius:12px;border:1px solid var(--line);background:var(--card);width:100%;min-height:46px}
 .row{display:flex;gap:8px;align-items:center;margin-top:18px;flex-wrap:wrap}
 .row .grow{flex:1}
-.picks{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 4px}
 .toast{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(24px + env(safe-area-inset-bottom));background:var(--ink);color:var(--bg);border-radius:14px;padding:8px 8px 8px 16px;display:none;align-items:center;gap:12px;z-index:30;max-width:calc(100% - 24px)}
 .toast.open{display:flex}
 .toast button{background:none;border:0;color:light-dark(#8fe0ad,#2f7a4e);font-weight:700;min-height:40px;padding:0 10px}
 @media(prefers-reduced-motion:no-preference){.panel{animation:up .2s ease-out}@keyframes up{from{transform:translateY(24px);opacity:.5}}}
-/* added for the modular version (no inline styles, so the content policy can forbid them) */
 .row.center{justify-content:center}
 .row.flush{margin-top:0}
-.footer{justify-content:center;margin-top:28px}
-.lvl.inline{display:inline}
 .intro{margin:6px 0 10px}
-.code{font-size:14px;padding:10px 12px;border-radius:12px;border:1px solid var(--line);background:var(--card);width:100%;color:var(--ink);font-family:ui-monospace,monospace;resize:vertical}
